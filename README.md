@@ -26,17 +26,12 @@ Select Web Server 1 (the original instance used to create the AMI) and terminate
 
 ## OUTPUT
 
-<img width="1920" height="1200" alt="Screenshot 2026-11-25 104232" src="https://github.com/user-attachments/assets/fea1748d-3cce-4360-9dff-2ae0d0649685" />
-
-<img width="1920" height="1200" alt="Screenshot 2026-11-25 104724" src="https://github.com/user-attachments/assets/386f1414-2f52-4757-9f9f-f48df3c35dd3" />
-
-<img width="1920" height="1200" alt="Screenshot 2026-11-25 105512" src="https://github.com/user-attachments/assets/397c0dbd-6ff5-4dab-8e53-240b8da03331" />
-
-<img width="1920" height="1200" alt="Screenshot 2026-11-25 110958" src="https://github.com/user-attachments/assets/959b2361-d906-4062-83a3-733e50f6c97e" />
-
-<img width="1920" height="1200" alt="Screenshot 2026-11-25 104223" src="https://github.com/user-attachments/assets/8896d6c2-806d-4177-985f-c4f0fdf51dea" />
-
-<img width="1920" height="1200" alt="Screenshot 2026-11-25 105758" src="https://github.com/user-attachments/assets/c820c03e-ad23-42e7-baff-14c14c412e53" />
+<img width="1052" height="532" alt="Screenshot 2026-12-02 200310" src="https://github.com/user-attachments/assets/7e3fce61-d179-4b67-a64a-677c84f8e37f" />
+<img width="1045" height="487" alt="Screenshot 2026-12-02 200251" src="https://github.com/user-attachments/assets/51c2d9aa-8673-4aac-b784-48d35f01c1ef" />
+<img width="1027" height="530" alt="Screenshot 2026-12-02 200237" src="https://github.com/user-attachments/assets/3f833aef-378c-4f7d-8224-024ab808f8c6" />
+<img width="1041" height="507" alt="Screenshot 2026-12-02 200219" src="https://github.com/user-attachments/assets/9d054246-5ab6-48f0-98a7-5a29939f0e69" />
+<img width="1037" height="531" alt="Screenshot 2026-12-02 200203" src="https://github.com/user-attachments/assets/3f2dee9f-76fc-466b-9518-441b4a134067" />
+<img width="1037" height="535" alt="Screenshot 2026-12-02 200137" src="https://github.com/user-attachments/assets/0de2f8eb-267c-4118-84ca-f280b8007ac2" />
 
 ## RESULT
 Thus, an AMI was created from a running EC2 instance, a Load Balancer was configured to distribute traffic across multiple instances, an Auto Scaling group was set up with a target tracking scaling policy, and the infrastructure was verified to automatically scale out under increased load using CloudWatch alarms.
