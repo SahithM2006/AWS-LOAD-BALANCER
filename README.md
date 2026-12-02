@@ -1,7 +1,7 @@
 # AWS-LOAD-BALANCER
 # EX 6B AWS LOAD BALANCER
-## NAME: Levin Paul David
-## REG NUMBER: 212224040170 
+## NAME: Sahith M
+## REG NUMBER: 212224230236
 
 ## AIM
 To use Elastic Load Balancing (ELB) and Auto Scaling services to load balance and automatically scale an AWS infrastructure.
